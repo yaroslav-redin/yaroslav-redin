@@ -84,6 +84,14 @@
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+## <img src="assets/icons/ai-tools.svg" width="24" height="24" alt=""> AI Tools
+
+![ChatGPT](assets/badges/chatgpt.svg)
+![Codex](assets/badges/codex.svg)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
+
 ## <img src="assets/icons/folder-git-2.svg" width="24" height="24" alt=""> Проекты
 
 > [!IMPORTANT]
