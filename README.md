@@ -48,7 +48,6 @@
 ![Codex](assets/badges/codex.svg)
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
-![GigaChat](assets/badges/gigachat.svg)
 
 **Backend**
 
