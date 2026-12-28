@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="109" height="28" role="img" aria-label="GIGACHAT">
+<title>GigaChat</title>
+<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+<stop stop-color="#90ff66"/><stop offset=".48" stop-color="#19efb1"/><stop offset="1" stop-color="#51caff"/>
+</linearGradient></defs>
+<rect width="109" height="28" fill="#073e38"/>
+<g transform="translate(7 5)">
+<path fill="url(#g)" d="M9 0C14.6 0 18 3.5 18 8.4S14.1 17 9 17a11 11 0 0 1-4-.8L.8 18l1-4.5A8 8 0 0 1 0 8.4C0 3.5 3.6 0 9 0Z"/>
+<path fill="#073e38" d="M9 2.3Q9.8 7.5 15.2 8.4Q9.8 9.3 9 14.6Q8.2 9.3 2.8 8.4Q8.2 7.5 9 2.3Z"/>
+</g>
+<text fill="white" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100" transform="scale(.1)" x="645" y="175" textLength="650" font-weight="bold">GIGACHAT</text></svg>
